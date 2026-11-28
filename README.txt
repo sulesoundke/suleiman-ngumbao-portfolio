@@ -110,7 +110,7 @@ VERSION 9 UPDATE — PROJECT PAGES & BOOKING REQUESTS
 - Booking requests are inquiries, not confirmed appointments.
 
 YOUTUBE LINKS ADDED
-Chemichemi Studios YouTube channel: https://youtube.com/@chemicheemistudiosltd
+Chemichemi Studios YouTube channel: https://youtube.com/@chemichemistudiosltd
 Taswira trailer: https://youtu.be/R7SuLju867w
 Tsozi trailer: https://youtu.be/7Ty_AwntqNc
 
