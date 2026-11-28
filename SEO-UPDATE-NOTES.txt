@@ -1,0 +1,7 @@
+Version 30 SEO enhancements:
+- Expanded Person structured data on homepage.
+- Added Movie, TVSeries or CreativeWork structured data to project pages.
+- Added Open Graph image and Twitter large-image metadata.
+- Preserved existing page design, URLs, sitemap.xml, robots.txt and assets.
+
+After deployment, test pages in Google Search Console URL Inspection and Rich Results Test. Structured data helps search engines understand content but does not guarantee rich results or rankings.
